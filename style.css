@@ -1,0 +1,112 @@
+/* =========================================================
+   style.css — estilo compartilhado por todas as páginas
+   (pt e en). Mude aqui e o site inteiro muda.
+   ========================================================= */
+
+/* ---- Página como um todo ---- */
+body {
+  max-width: 760px;          /* largura da coluna de texto (como a \textwidth) */
+  margin: 0 auto;            /* centraliza a coluna */
+  padding: 0 20px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  line-height: 1.6;          /* espaçamento entre linhas */
+  color: #222;
+  background: #fff;
+}
+
+/* ---- Cabeçalho e menu ---- */
+header {
+  display: flex;                    /* nome à esquerda, menu à direita */
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;                  /* em telas estreitas, o menu desce para a linha de baixo */
+  padding: 24px 0 12px;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 32px;
+}
+
+.nome-site {
+  margin: 0;
+  font-size: 20px;
+}
+
+.nome-site a {
+  color: #222;
+}
+
+nav a {
+  margin-left: 18px;
+  color: #555;
+}
+
+nav a.atual {                 /* a página em que estamos */
+  color: #222;
+  font-weight: bold;
+}
+
+nav a.idioma {                /* link de troca de idioma */
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 1px 8px;
+}
+
+/* ---- Títulos ---- */
+h1 {
+  font-weight: normal;
+  font-size: 32px;
+  margin: 0 0 8px;
+}
+
+h2 {
+  font-weight: normal;
+  font-size: 23px;
+  margin-top: 36px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 4px;
+}
+
+/* ---- Links ---- */
+a {
+  color: #1a5fb4;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ---- Bloco com foto na página inicial ---- */
+.apresentacao {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.foto {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;          /* recorta a foto sem distorcer */
+  border-radius: 6px;
+}
+
+/* ---- Listas de publicações e cursos ---- */
+.publicacoes li,
+.cursos li {
+  margin-bottom: 16px;
+}
+
+.titulo {
+  font-weight: bold;
+}
+
+/* ---- Rodapé ---- */
+footer {
+  margin-top: 60px;
+  padding: 16px 0 32px;
+  border-top: 1px solid #ddd;
+  font-size: 14px;
+  color: #777;
+}
